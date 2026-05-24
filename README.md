@@ -39,3 +39,17 @@ Clone the repository:
 ```bash
 git clone https://github.com/fathimadiyana/Cats-Dogs-SVM-Classification.git
 cd Cats-Dogs-SVM-Classification
+Install dependencies:
+
+pip install -r requirements.txt
+
+Open the notebook:
+
+jupyter notebook Cats_Dogs_SVM.ipynb
+Output
+
+The SVM model classifies images as either Cat or Dog.
+
+Conclusion
+
+This project helped me understand image preprocessing and how Support Vector Machines can be used for image classification.
